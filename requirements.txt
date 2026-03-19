@@ -1,0 +1,2 @@
+prefect==3.6.21
+pandas==3.0.1
